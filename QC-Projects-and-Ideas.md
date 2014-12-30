@@ -1,9 +1,10 @@
 # Ideas for QC analysis
 
-Q: Can we see if our antibody cocktails show any variation?  
-_Time/Frequency analysis of data looking for cyclic changes in intensity _
+Q: Can we see if our antibody cocktails show any variation?  Either due to preanalytic or tandem breakdown?
+_Time/Frequency analysis of data looking for cyclic changes in intensity_
 
 Q: Do the PMTs change over time?  
+_I would look at one channel, one flourophore, one antibody on one machine for long periods of time ~years_
 
 Q: How consistent are we at maintaining the resolution (ie separation) between positive and negative populations?  
 
@@ -16,6 +17,6 @@ Q: How much variation is there in the compensation (required and inputed)?
 
 Q: How well does the performance between machines match?  Are LSRa and LSRb well matched?  
 
-Q: Can we figure out how much of any given antibody we use?
+Q: Can we figure out how much of any given antibody we use?  What is the rate of repeat samples in our data set?
 
 Q: What is our rate of capturing the desired number of events per our SOP?  How often do we collect 150,000 cells for routine B/T cell diagnosis?  10^6 cells for MRD?
