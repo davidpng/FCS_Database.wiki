@@ -1,6 +1,6 @@
 # Ideas for QC analysis
 
-Q: Can we see if our antibody cocktails show any variation?  Either due to preanalytic or tandem breakdown?
+Q: Can we see if our antibody cocktails show any variation?  Either due to preanalytic or tandem breakdown?  
 _Time/Frequency analysis of data looking for cyclic changes in intensity_
 
 Q: Do the PMTs change over time?  
