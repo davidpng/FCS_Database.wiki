@@ -1,3 +1,21 @@
-Ideas for QC analysis
+# Ideas for QC analysis
 
-Time/Frequency analysis of data looking for cyclic changes in intensity
+Q: Can we see if our antibody cocktails show any variation?  
+_Time/Frequency analysis of data looking for cyclic changes in intensity _
+
+Q: Do the PMTs change over time?  
+
+Q: How consistent are we at maintaining the resolution (ie separation) between positive and negative populations?  
+
+Q: Can we determine when a specimen starts to decay (identify a decay rate).  
+_We should look at the time of collection vs time of run and see the loss rate from the singlet and viablity gate_
+
+Q: Can we see when new batches of tandem antibodies are used for clinical cases?  
+
+Q: How much variation is there in the compensation (required and inputed)?  
+
+Q: How well does the performance between machines match?  Are LSRa and LSRb well matched?  
+
+Q: Can we figure out how much of any given antibody we use?
+
+Q: What is our rate of capturing the desired number of events per our SOP?  How often do we collect 150,000 cells for routine B/T cell diagnosis?  10^6 cells for MRD?
