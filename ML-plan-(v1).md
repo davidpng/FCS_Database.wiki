@@ -45,8 +45,27 @@
  * Output: Text file with annotations with primary key of case_number
 1. Merge data
  * Inputs:
-     * Clinical Annotation [optional]
+     * Clinical Annotation ($ca)
      * db ($mscdb)
      * hdf5 ($Hodgkin_features)
-
+ * Process:
+     * Get list of cases in $CA and case_tube_idx's in HDF
+     * Choose cases/case_tube_idxs [1:1]
+         * Cases must be in $CA, $mscdb
+         * Case_tube_idx must be in $Hodgkin_features
+         * Method: first, just pick the most recent case_tube_idx for each case
+         * Future methods: incorporate QC information to filter case_tube_idx's
+     * Get df of case, HDF5_data(cti) through query of HDF_obj
+     * Get df of case, annotations from $CA filtered by case_list
+     * Push df of failed [case_number, str(e)]
+     * Push method/version information from HDF5_features + current version
+ * Output:
+     * HDF5 object ($Hodgkin_ML_input)
+         * Data:
+             * feature_df
+             * annotation_df
+             * failed_cases + error_message
+             * method/bin/version + version
+          * Methods:
+             * I/O each data Q
 
