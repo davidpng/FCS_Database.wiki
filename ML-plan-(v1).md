@@ -68,3 +68,8 @@
              * method/bin/version + version
           * Methods:
              * I/O each data Q
+
+1. flow_ML
+ * Input: $hodgkin_ML_input
+ * Output:
+     * features, weights, statistics, pretty pictures, knowledge
