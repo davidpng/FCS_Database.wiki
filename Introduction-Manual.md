@@ -53,8 +53,18 @@
          * -antigens - location of a new (copied) database containing statistics info in addition to meta info
          * _N.B.: DOES NOT take Database search/parsers arguments_
 
-* Query FCS db for Hodgkins tubes 
-    * example: `./flowanal.py query_db --tubes Hodgkins --daterange 2012-01-01 2013-01-01 --outfile db/cases.tmp`
+* Extract and Put Features into HDF5 object
+    * example: `./flowanal.py -vvv /home/local/AMC/ngdavid/clinical_cHL_cases/ -db fcs_meta.db -hdf5 Hodgkin_Features.hdf5'
+    * arguments: 
+         * dir - base directory of the FCS files that the database was generated on [required]
+         * -db - name and location of the database that drives search [default db/fcs_meta.db]
+         * -hdf5 - name and location of the hdf5 file that will store the feature extracted dataset
+         * -method - Feature Extraction method to use [default: Full, 2D]
+
+
+* Query FCS db for 
+    * Hodgkin tube example: `./flowanal.py query_db --tubes Hodgkins --daterange 2012-01-01 2013-01-01 --outfile db/cases.tmp`
+    * arguments:
          * --db - location of the database that drives search [default db/fcs_meta.db]
          * -o - <str> - File to export query to [optional]
          * -gf - <bool> - Query database to get set of files
@@ -62,5 +72,9 @@
          * -etype - <str> - Specify whether to capture data as dictionary or pandas dataframe [default: 'dict_dict', 'df']
          * -gf - <bool> - 
          * _N.B.: Takes Database search/parsers arguments_
+
 * Template for querying FCS db and doing something with results 
     * example: `./flowanal.py template-query_do /home/local/AMC/ngdavid/clinical_cHL_cases/ -tubes Hodgkins -dates 2013-1-1 2013-1-10`
+    * arguments: 
+         * same as query_db
+
