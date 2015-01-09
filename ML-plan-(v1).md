@@ -44,6 +44,7 @@
      * built atop query_db with df output option
  * Output: Text file with annotations with primary key of case_number
 1. Merge data
+ * Subcommand: make_ML_data (modeled off of run_ML_analysis)
  * Inputs:
      * Clinical Annotation ($ca)
      * db ($mscdb)
