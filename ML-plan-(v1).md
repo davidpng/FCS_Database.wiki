@@ -38,5 +38,15 @@
          * bin/method information
  * Methods
      * I/O
+1. Build clinical annotation: [_NOT implemented_]
+ * Inputs: Clinical db + Query options
+ * Subcommand: db_make_annotations
+     * built atop query_db with df output option
+ * Output: Text file with annotations with primary key of case_number
+1. Merge data
+ * Inputs:
+     * Clinical Annotation [optional]
+     * db ($mscdb)
+     * hdf5 ($Hodgkin_features)
 
 
