@@ -68,4 +68,3 @@
              * method/bin/version + version
           * Methods:
              * I/O each data Q
-
